@@ -1,0 +1,67 @@
+.discover-grid {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.place {
+  display: grid;
+  grid-template-areas:
+    "title"
+    "photo"
+    "description"
+    "address"
+    "button";
+  gap: 0.75rem;
+  padding: 1rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.place h2 {
+  grid-area: title;
+}
+
+.place figure {
+  grid-area: photo;
+}
+
+.place img {
+  width: 100%;
+  height: auto;
+}
+
+.place p {
+  grid-area: description;
+}
+
+.place address {
+  grid-area: address;
+  font-style: italic;
+}
+
+.place button {
+  grid-area: button;
+  padding: 0.6rem;
+}
+
+@media (min-width: 641px) {
+  .place {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "title title"
+      "photo description"
+      "photo address"
+      "button button";
+  }
+
+  .place img:hover {
+    opacity: 0.7;
+  }
+}
+
+@media (min-width: 1025px) {
+  .discover-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
