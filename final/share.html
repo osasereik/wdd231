@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Share a Dish | Taste of Edo</title>
+  <meta name="description" content="Suggest a Nigerian dish that should be added to Taste of Edo.">
+  <meta name="author" content="Osasere Ikponmwosa">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Share a Nigerian Dish | Taste of Edo">
+  <meta property="og:description" content="Suggest a Nigerian dish that should be added to Taste of Edo.">
+  <meta property="og:image" content="https://osasereik.github.io/wdd231/final/images/jollof-rice.webp">
+  <meta property="og:url" content="https://osasereik.github.io/wdd231/final/share.html">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script type="module" src="scripts/share.js"></script>
+</head>
+
+<body>
+  <header>
+    <a class="site-name" href="index.html">Taste of Edo</a>
+    <button id="menu" type="button" aria-label="Open menu" aria-expanded="false"></button>
+    <nav>
+      <ul id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="dishes.html">Explore</a></li>
+        <li class="current"><a href="share.html">Share a Dish</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Share a Dish</h1>
+    <p>Is your favourite dish missing? Tell me about it and I may add it to the site.</p>
+
+    <form id="share-form" class="share-form" action="thanks.html" method="get">
+      <label>Your name
+        <input type="text" name="name" autocomplete="name" required>
+      </label>
+      <label>Email
+        <input type="email" name="email" autocomplete="email" placeholder="name@example.com" required>
+      </label>
+      <label>Name of the dish
+        <input type="text" name="dish" required>
+      </label>
+      <label>Where is it from?
+        <select name="region" required>
+          <option value="">Choose a region</option>
+          <option>Edo State</option>
+          <option>Delta State</option>
+          <option>South West</option>
+          <option>South East</option>
+          <option>South South</option>
+          <option>Northern Nigeria</option>
+        </select>
+      </label>
+      <label>Tell me about it
+        <textarea name="story" rows="5"></textarea>
+      </label>
+      <input type="hidden" name="sent" id="sent">
+      <input type="submit" value="Send Dish">
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Taste of Edo | Osasere Ikponmwosa | WDD 231</p>
+    <p><a href="attributions.html">Attributions</a> | <a href="#">Video Demo</a></p>
+    <p>Last modified: <span id="modified"></span></p>
+  </footer>
+</body>
+
+</html>

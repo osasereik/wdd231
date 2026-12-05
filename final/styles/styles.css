@@ -1,0 +1,252 @@
+:root {
+  --green: #1f5e3b;
+  --orange: #d9822b;
+  --cream: #fbf6ec;
+  --brown: #2b2118;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Open Sans", Arial, sans-serif;
+  color: var(--brown);
+  background-color: var(--cream);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+.site-name {
+  font-family: "Lora", Georgia, serif;
+  color: var(--green);
+  line-height: 1.3;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Header and navigation */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  background-color: var(--green);
+}
+
+.site-name {
+  font-size: 1.5rem;
+  color: var(--cream);
+  text-decoration: none;
+}
+
+#menu {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  font-size: 1.5rem;
+  color: var(--cream);
+  background-color: var(--green);
+  border: 2px solid var(--cream);
+  cursor: pointer;
+}
+
+#menu::before {
+  content: "\2630";
+}
+
+#menu.open::before {
+  content: "\2715";
+}
+
+nav {
+  flex-basis: 100%;
+}
+
+nav ul {
+  display: none;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav ul.open {
+  display: block;
+}
+
+nav a {
+  display: block;
+  padding: 0.6rem 0.5rem;
+  color: var(--cream);
+  text-decoration: none;
+}
+
+nav a:hover,
+nav .current a {
+  color: var(--brown);
+  background-color: var(--orange);
+}
+
+/* Main content */
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+h2 {
+  border-bottom: 3px solid var(--orange);
+}
+
+.today {
+  display: grid;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: var(--white);
+  border-left: 5px solid var(--orange);
+}
+
+.today h3 {
+  margin-top: 0;
+}
+
+.dish-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.dish {
+  padding-bottom: 1rem;
+  background-color: var(--white);
+  border: 1px solid var(--orange);
+}
+
+.dish h2,
+.dish h3,
+.dish p {
+  margin: 0.5rem 1rem;
+}
+
+.dish h2 {
+  border: none;
+}
+
+a {
+  color: var(--green);
+}
+
+.button,
+button,
+input[type="submit"] {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  font: inherit;
+  font-weight: 700;
+  color: var(--white);
+  background-color: var(--green);
+  border: none;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.dish button {
+  margin: 0.5rem 1rem 0;
+}
+
+.button {
+  margin-top: 1.5rem;
+}
+
+/* Forms */
+.filters,
+.share-form {
+  display: grid;
+  gap: 1rem;
+  max-width: 500px;
+}
+
+label {
+  display: grid;
+  font-weight: 700;
+}
+
+.check {
+  display: block;
+}
+
+input,
+select,
+textarea {
+  padding: 0.5rem;
+  font: inherit;
+  border: 1px solid var(--brown);
+}
+
+input[type="submit"] {
+  justify-self: start;
+}
+
+dialog {
+  max-width: 450px;
+  border: none;
+  border-top: 5px solid var(--orange);
+}
+
+dialog::backdrop {
+  background-color: #00000099;
+}
+
+.results {
+  padding: 1rem;
+  background-color: var(--white);
+  border-left: 5px solid var(--orange);
+}
+
+/* Footer */
+footer {
+  margin-top: 2rem;
+  padding: 1rem;
+  text-align: center;
+  color: var(--cream);
+  background-color: var(--green);
+}
+
+footer p {
+  margin: 0.25rem 0;
+}
+
+footer a {
+  color: var(--cream);
+}
+
+/* Larger screens */
+@media (min-width: 700px) {
+  #menu {
+    display: none;
+  }
+
+  nav {
+    flex-basis: auto;
+  }
+
+  nav ul,
+  nav ul.open {
+    display: flex;
+    gap: 0.5rem;
+  }
+
+  .today {
+    grid-template-columns: 400px 1fr;
+    align-items: start;
+  }
+}

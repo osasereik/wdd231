@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Dishes | Taste of Edo</title>
+  <meta name="description" content="Browse 15 Nigerian dishes by type, region, and ingredients, and find meat-free options.">
+  <meta name="author" content="Osasere Ikponmwosa">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Explore Nigerian Dishes | Taste of Edo">
+  <meta property="og:description" content="Browse 15 Nigerian dishes by type, region, and ingredients, and find meat-free options.">
+  <meta property="og:image" content="https://osasereik.github.io/wdd231/final/images/jollof-rice.webp">
+  <meta property="og:url" content="https://osasereik.github.io/wdd231/final/dishes.html">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script type="module" src="scripts/dishes.js"></script>
+</head>
+
+<body>
+  <header>
+    <a class="site-name" href="index.html">Taste of Edo</a>
+    <button id="menu" type="button" aria-label="Open menu" aria-expanded="false"></button>
+    <nav>
+      <ul id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li class="current"><a href="dishes.html">Explore</a></li>
+        <li><a href="share.html">Share a Dish</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Explore Nigerian Dishes</h1>
+
+    <form class="filters">
+      <label>Type of dish
+        <select id="category">
+          <option value="all">All dishes</option>
+          <option value="Soup">Soups</option>
+          <option value="Main">Rice and swallows</option>
+          <option value="Snack">Snacks and sides</option>
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" id="meat-free"> Meat-free only</label>
+    </form>
+
+    <p id="count"></p>
+    <div id="dish-list" class="dish-grid"></div>
+
+    <dialog id="dish-dialog">
+      <h2></h2>
+      <div id="dialog-text"></div>
+      <button type="button" id="close-dialog">Close</button>
+    </dialog>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Taste of Edo | Osasere Ikponmwosa | WDD 231</p>
+    <p><a href="attributions.html">Attributions</a> | <a href="#">Video Demo</a></p>
+    <p>Last modified: <span id="modified"></span></p>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taste of Edo | Traditional Nigerian Dishes</title>
+  <meta name="description" content="Discover traditional dishes from Edo State and across Nigeria, with a new dish of the day.">
+  <meta name="author" content="Osasere Ikponmwosa">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Taste of Edo | Traditional Nigerian Dishes">
+  <meta property="og:description" content="Discover traditional dishes from Edo State and across Nigeria, with a new dish of the day.">
+  <meta property="og:image" content="https://osasereik.github.io/wdd231/final/images/jollof-rice.webp">
+  <meta property="og:url" content="https://osasereik.github.io/wdd231/final/index.html">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script type="module" src="scripts/home.js"></script>
+</head>
+
+<body>
+  <header>
+    <a class="site-name" href="index.html">Taste of Edo</a>
+    <button id="menu" type="button" aria-label="Open menu" aria-expanded="false"></button>
+    <nav>
+      <ul id="nav-links">
+        <li class="current"><a href="index.html">Home</a></li>
+        <li><a href="dishes.html">Explore</a></li>
+        <li><a href="share.html">Share a Dish</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>Taste of Edo</h1>
+      <h2>Dish of the Day</h2>
+      <div id="today" class="today"></div>
+    </section>
+
+    <section>
+      <h2>What Makes Edo Dishes Special?</h2>
+      <p>Food in Edo State is built around palm oil, yam, plantain, and fresh fish from the rivers and creeks. Soups are cooked slowly with local spices and are usually eaten by hand with a swallow like starch or pounded yam. Many dishes are shared at family gatherings, festivals, and Sunday lunches.</p>
+      <p>This site introduces some of the dishes I grew up with in Benin City, along with favourites from other parts of Nigeria.</p>
+    </section>
+
+    <section>
+      <h2>Featured Edo Dishes</h2>
+      <div id="featured" class="dish-grid"></div>
+    </section>
+
+    <a class="button" href="dishes.html">Explore All Dishes</a>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Taste of Edo | Osasere Ikponmwosa | WDD 231</p>
+    <p><a href="attributions.html">Attributions</a> | <a href="#">Video Demo</a></p>
+    <p>Last modified: <span id="modified"></span></p>
+  </footer>
+</body>
+
+</html>

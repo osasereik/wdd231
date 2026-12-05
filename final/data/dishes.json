@@ -1,0 +1,167 @@
+[
+  {
+    "name": "Owo Soup",
+    "category": "Soup",
+    "region": "Edo (Benin)",
+    "ingredients": "Palm oil, potash, dried fish, pepper",
+    "servedWith": "Boiled yam, plantain, or starch",
+    "meatFree": false,
+    "description": "A smooth, bright orange soup that is a favourite in Benin homes. Palm oil and potash give it its colour and rich texture.",
+    "image": "owo-soup.webp",
+    "alt": "Plate of orange owo soup with pieces of fish"
+  },
+  {
+    "name": "Banga Soup",
+    "category": "Soup",
+    "region": "Delta and Edo",
+    "ingredients": "Palm fruit extract, beletete spice, fish",
+    "servedWith": "Starch or eba",
+    "meatFree": false,
+    "description": "A thick soup made from fresh palm fruit. Local spices like beletete give it a strong smell and flavour.",
+    "image": "banga-soup.webp",
+    "alt": "Bowl of banga soup served beside eba"
+  },
+  {
+    "name": "Starch",
+    "category": "Main",
+    "region": "Delta and Edo",
+    "ingredients": "Cassava starch, palm oil, water",
+    "servedWith": "Owo soup or banga soup",
+    "meatFree": true,
+    "description": "A stretchy yellow swallow made by cooking cassava starch with palm oil. It is eaten by hand with soup.",
+    "image": "starch.webp",
+    "alt": "Starch served with a plate of owo soup"
+  },
+  {
+    "name": "Egusi Soup",
+    "category": "Soup",
+    "region": "Across Nigeria",
+    "ingredients": "Ground melon seeds, leafy greens, palm oil",
+    "servedWith": "Pounded yam, eba, or fufu",
+    "meatFree": false,
+    "description": "One of the most popular soups in Nigeria. Ground melon seeds make it thick and nutty.",
+    "image": "egusi-soup.webp",
+    "alt": "Large pot of egusi soup"
+  },
+  {
+    "name": "Jollof Rice",
+    "category": "Main",
+    "region": "Across Nigeria",
+    "ingredients": "Rice, tomatoes, peppers, onions",
+    "servedWith": "Fried plantain, chicken, or salad",
+    "meatFree": true,
+    "description": "Rice cooked in a spicy tomato and pepper sauce. No Nigerian party is complete without it.",
+    "image": "jollof-rice.webp",
+    "alt": "Plate of jollof rice with vegetables and an egg"
+  },
+  {
+    "name": "Pounded Yam",
+    "category": "Main",
+    "region": "Across Nigeria",
+    "ingredients": "Yam, water",
+    "servedWith": "Egusi, vegetable, or okra soup",
+    "meatFree": true,
+    "description": "Boiled yam pounded until smooth and soft. It is one of the most loved swallows in the country.",
+    "image": "pounded-yam.webp",
+    "alt": "Ball of pounded yam beside a bowl of vegetable soup"
+  },
+  {
+    "name": "Afang Soup",
+    "category": "Soup",
+    "region": "Akwa Ibom and Cross River",
+    "ingredients": "Afang leaves, waterleaf, periwinkle",
+    "servedWith": "Fufu or pounded yam",
+    "meatFree": false,
+    "description": "A rich vegetable soup from the south-south. Afang leaves are sliced very thin and cooked with waterleaf.",
+    "image": "afang-soup.webp",
+    "alt": "Bowl of green afang soup with meat"
+  },
+  {
+    "name": "Edikang Ikong",
+    "category": "Soup",
+    "region": "Akwa Ibom and Cross River",
+    "ingredients": "Pumpkin leaves, waterleaf, palm oil",
+    "servedWith": "Fufu, eba, or pounded yam",
+    "meatFree": false,
+    "description": "A vegetable soup packed with pumpkin leaves and waterleaf. It is known as a soup for special guests.",
+    "image": "edikang-ikong.webp",
+    "alt": "Bowl of dark green edikang ikong soup"
+  },
+  {
+    "name": "Efo Riro",
+    "category": "Soup",
+    "region": "South West",
+    "ingredients": "Spinach, peppers, palm oil, locust beans",
+    "servedWith": "Pounded yam, rice, or eba",
+    "meatFree": false,
+    "description": "A Yoruba spinach stew cooked in a pepper sauce. The name means stirred leaves.",
+    "image": "efo-riro.webp",
+    "alt": "Bowl of efo riro spinach stew"
+  },
+  {
+    "name": "Pepper Soup",
+    "category": "Soup",
+    "region": "Across Nigeria",
+    "ingredients": "Goat meat or fish, pepper soup spice, yam",
+    "servedWith": "Boiled yam or on its own",
+    "meatFree": false,
+    "description": "A light, very spicy soup. Many people drink it when it is cold or when they are feeling unwell.",
+    "image": "pepper-soup.webp",
+    "alt": "Bowl of pepper soup beside a plate of boiled yam"
+  },
+  {
+    "name": "Suya",
+    "category": "Snack",
+    "region": "Northern Nigeria",
+    "ingredients": "Beef, yaji spice, groundnuts",
+    "servedWith": "Sliced onions and tomatoes",
+    "meatFree": false,
+    "description": "Thin slices of spiced beef grilled on sticks. It is sold by the roadside in the evening all over the country.",
+    "image": "suya.webp",
+    "alt": "Sticks of raw spiced suya ready for grilling"
+  },
+  {
+    "name": "Moi Moi",
+    "category": "Snack",
+    "region": "Across Nigeria",
+    "ingredients": "Black-eyed beans, peppers, onions",
+    "servedWith": "Jollof rice, pap, or custard",
+    "meatFree": true,
+    "description": "A steamed bean pudding. It is often cooked in leaves or small cups with egg or fish inside.",
+    "image": "moi-moi.webp",
+    "alt": "Cups of orange moi moi on a plate"
+  },
+  {
+    "name": "Akara",
+    "category": "Snack",
+    "region": "Across Nigeria",
+    "ingredients": "Black-eyed beans, onions, pepper",
+    "servedWith": "Pap, bread, or custard",
+    "meatFree": true,
+    "description": "Deep-fried bean cakes that are crispy outside and soft inside. A favourite breakfast.",
+    "image": "akara.webp",
+    "alt": "Pile of golden fried akara balls"
+  },
+  {
+    "name": "Dodo",
+    "category": "Snack",
+    "region": "Across Nigeria",
+    "ingredients": "Ripe plantain, vegetable oil, salt",
+    "servedWith": "Rice, beans, or eggs",
+    "meatFree": true,
+    "description": "Sweet ripe plantain sliced and fried until golden. It goes well with almost any meal.",
+    "image": "dodo.webp",
+    "alt": "Bowl of fried plantain slices"
+  },
+  {
+    "name": "Puff-Puff",
+    "category": "Snack",
+    "region": "Across Nigeria",
+    "ingredients": "Flour, sugar, yeast, nutmeg",
+    "servedWith": "On its own or with a cold drink",
+    "meatFree": true,
+    "description": "Soft, sweet balls of fried dough. They are a popular street snack and party treat.",
+    "image": "puff-puff.webp",
+    "alt": "Three puff-puff balls dusted with sugar"
+  }
+]

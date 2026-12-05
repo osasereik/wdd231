@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You | Taste of Edo</title>
+  <meta name="description" content="Thank you for sharing a dish with Taste of Edo.">
+  <meta name="author" content="Osasere Ikponmwosa">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Thank You for Sharing | Taste of Edo">
+  <meta property="og:description" content="Thank you for sharing a dish with Taste of Edo.">
+  <meta property="og:image" content="https://osasereik.github.io/wdd231/final/images/jollof-rice.webp">
+  <meta property="og:url" content="https://osasereik.github.io/wdd231/final/thanks.html">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script type="module" src="scripts/thanks.js"></script>
+</head>
+
+<body>
+  <header>
+    <a class="site-name" href="index.html">Taste of Edo</a>
+    <button id="menu" type="button" aria-label="Open menu" aria-expanded="false"></button>
+    <nav>
+      <ul id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="dishes.html">Explore</a></li>
+        <li><a href="share.html">Share a Dish</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Thank You for Sharing!</h1>
+    <p>Here is what you sent:</p>
+    <div class="results">
+      <p>Name: <span id="name"></span></p>
+      <p>Email: <span id="email"></span></p>
+      <p>Dish: <span id="dish"></span></p>
+      <p>Region: <span id="region"></span></p>
+      <p>About the dish: <span id="story"></span></p>
+      <p>Sent: <span id="sent"></span></p>
+    </div>
+    <a class="button" href="dishes.html">Back to the Dishes</a>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Taste of Edo | Osasere Ikponmwosa | WDD 231</p>
+    <p><a href="attributions.html">Attributions</a> | <a href="#">Video Demo</a></p>
+    <p>Last modified: <span id="modified"></span></p>
+  </footer>
+</body>
+
+</html>
