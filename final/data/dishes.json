@@ -4,9 +4,9 @@
     "category": "Soup",
     "region": "Edo (Benin)",
     "ingredients": "Palm oil, potash, dried fish, pepper",
-    "servedWith": "Boiled yam, plantain, or starch",
+    "servedWith": "Boiled Yam, plantain, or starch",
     "meatFree": false,
-    "description": "A smooth, bright orange soup that is a favourite in Benin homes. Palm oil and potash give it its colour and rich texture.",
+    "description": "A smooth and bright orange soup that is a favourite in Benin homes. Palm oil and potash give it its colour and rich texture.",
     "image": "owo-soup.webp",
     "alt": "Plate of orange owo soup with pieces of fish"
   },
@@ -39,7 +39,7 @@
     "ingredients": "Ground melon seeds, leafy greens, palm oil",
     "servedWith": "Pounded yam, eba, or fufu",
     "meatFree": false,
-    "description": "One of the most popular soups in Nigeria. Ground melon seeds make it thick and nutty.",
+    "description": "One of the most popular soups enjoyed in Nigeria. Ground melon seeds make it thick and nutty.",
     "image": "egusi-soup.webp",
     "alt": "Large pot of egusi soup"
   },

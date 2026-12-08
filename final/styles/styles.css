@@ -33,7 +33,6 @@ img {
   height: auto;
 }
 
-/* Header and navigation */
 header {
   display: flex;
   flex-wrap: wrap;
@@ -96,7 +95,6 @@ nav .current a {
   background-color: var(--orange);
 }
 
-/* Main content */
 main {
   max-width: 1000px;
   margin: 0 auto;
@@ -167,7 +165,6 @@ input[type="submit"] {
   margin-top: 1.5rem;
 }
 
-/* Forms */
 .filters,
 .share-form {
   display: grid;
@@ -212,7 +209,6 @@ dialog::backdrop {
   border-left: 5px solid var(--orange);
 }
 
-/* Footer */
 footer {
   margin-top: 2rem;
   padding: 1rem;
@@ -229,7 +225,6 @@ footer a {
   color: var(--cream);
 }
 
-/* Larger screens */
 @media (min-width: 700px) {
   #menu {
     display: none;

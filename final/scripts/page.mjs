@@ -1,4 +1,3 @@
-// Shared setup for every page: menu button and footer dates
 export function setupPage() {
   const menuButton = document.querySelector("#menu");
   const nav = document.querySelector("#nav-links");

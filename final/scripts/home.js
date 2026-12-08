@@ -5,7 +5,6 @@ setupPage();
 
 const dishes = await getDishes();
 
-// Dish of the day changes once a day
 if (dishes.length > 0) {
   const dayNumber = Math.floor(Date.now() / 86400000);
   const today = dishes[dayNumber % dishes.length];
@@ -20,7 +19,6 @@ if (dishes.length > 0) {
     </div>`;
 }
 
-// Three Edo dishes for the featured section
 const edoDishes = dishes.filter((dish) => dish.region.includes("Edo"));
 
 document.querySelector("#featured").innerHTML = edoDishes
